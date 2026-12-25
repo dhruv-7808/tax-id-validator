@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f5f6f4;
+  --ink: #151b2b;
+  --rule: #d7dadd;
+  --muted: #5b6472;
+  --verified: #0e6e5d;
+  --invalid: #8c2f2a;
+  --warn: #8a6c1d;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-rule: var(--rule);
+  --color-muted: var(--muted);
+  --color-verified: var(--verified);
+  --color-invalid: var(--invalid);
+  --color-warn: var(--warn);
+  --font-sans: var(--font-serif);
+  --font-serif: var(--font-serif);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+@keyframes stamp-in {
+  from {
+    opacity: 0;
+    transform: scale(0.55) rotate(-20deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(-6deg);
+  }
+}
