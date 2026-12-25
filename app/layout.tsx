@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Source_Serif_4, Geist_Mono } from "next/font/google";
+import { countriesWithChecksum, taxIdRules } from "@/lib/taxIdRules";
 import "./globals.css";
 
 const sourceSerif = Source_Serif_4({
@@ -13,10 +14,11 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const checksumCount = taxIdRules.filter((r) => countriesWithChecksum.has(r.countryCode)).length;
+
 export const metadata: Metadata = {
   title: "Tax ID Validator — Instant KYB Field Validation",
-  description:
-    "Instantly validates business tax ID / registration number formats across 48 countries, with real checksum math for 8 of them.",
+  description: `Instantly validates business tax ID / registration number formats across ${taxIdRules.length} countries, with real checksum math for ${checksumCount} of them.`,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

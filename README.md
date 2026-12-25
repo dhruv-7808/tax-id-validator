@@ -3,7 +3,7 @@
 **Live demo:** [tax-id-validator-eight.vercel.app](https://tax-id-validator-eight.vercel.app)
 
 Instantly validates business tax ID / registration number **format and check digits**
-for 48 countries, catching typos before they're sent to a paid KYB registry lookup.
+for 49 countries, catching typos before they're sent to a paid KYB registry lookup.
 
 ![Screenshot of the validator, showing a valid Indian GSTIN with the 3D status seal](docs/screenshot.png)
 
@@ -19,7 +19,7 @@ before that call ever happens.
 - **8 countries** (AU, IN, BR, GB, DE, FR, IT, ES) have a real, documented checksum
   algorithm implemented in [`lib/checksums.ts`](lib/checksums.ts) — these mathematically
   catch single-digit typos, not just shape mismatches.
-- **40 more countries** are validated by format (regex) only — they confirm the ID
+- **41 more countries** are validated by format (regex) only — they confirm the ID
   "looks right" but can't catch a swapped digit, since no public checksum formula
   exists (or was implemented) for them yet.
 

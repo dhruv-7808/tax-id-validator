@@ -41,9 +41,9 @@ export default function Home() {
               <p className="mt-7 max-w-[52ch] text-[19px] leading-[1.65] text-muted lg:text-[20px]">
                 Onboarding forms usually send every tax ID straight to a KYB
                 provider&apos;s registry lookup — slow for the applicant, and
-                billed per call. This checks the shape for 48 countries, and the
-                real check digit for 8 of them, the instant someone finishes
-                typing.
+                billed per call. This checks the shape for {taxIdRules.length}{" "}
+                countries, and the real check digit for {checksumRules.length} of
+                them, the instant someone finishes typing.
               </p>
             </div>
 
